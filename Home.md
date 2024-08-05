@@ -6,6 +6,11 @@ This is an adonisJs v6 app, as such if any problem arise you are highly encourag
 ## Introduction
 
 This app is not using the view rendering functionalities of Adonis. It is only giving response in JSON format. The way adonisJs works can be mainly described like this : 
+
+### App management
+
+You will mainly use ace, an adonis command manager that will help you create files and manager database migations. You can also create custom commands. You can have more informations [here](https://docs.adonisjs.com/guides/references/commands)
+
 ### Routing
 You define routes and link them to the function of the controllers.
 ```JavaScript
