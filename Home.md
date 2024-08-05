@@ -74,11 +74,11 @@ export default class Piece extends BaseModel {
 
 ## Digging deeper
 
-1. [Routing]()
-2. [Validators]()
-3. [Controller]()
-4. [Mails]()
-5. [Database]()
-6. [Authentication]()
-7. [Middleware]()
-8. [Environment]()
+1. [Routing](https://github.com/Melomania-be/back/wiki/Routing)
+2. [Validators](https://github.com/Melomania-be/back/wiki/Validators)
+3. [Controller](https://github.com/Melomania-be/back/wiki/Controller)
+4. [Mails](https://github.com/Melomania-be/back/wiki/Mails)
+5. [Database](https://github.com/Melomania-be/back/wiki/Database)
+6. [Authentication](https://github.com/Melomania-be/back/wiki/Authentication)
+7. [Middleware](https://github.com/Melomania-be/back/wiki/Middleware)
+8. [Environment](https://github.com/Melomania-be/back/wiki/Environment)
