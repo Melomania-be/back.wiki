@@ -9,7 +9,7 @@ This app is not using the view rendering functionalities of Adonis. It is only g
 
 ### App management
 
-You will mainly use ace, an adonis command manager that will help you create files and manager database migations. You can also create custom commands. You can have more informations [here](https://docs.adonisjs.com/guides/references/commands)
+You will mainly use ace, an adonis command manager that will help you create files and manager database migations. You can also create custom commands. You can have more informations [here](https://docs.adonisjs.com/guides/references/commands).
 
 ### Routing
 You define routes and link them to the function of the controllers.
