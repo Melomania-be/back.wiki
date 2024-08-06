@@ -129,7 +129,7 @@ To have an admin account you can run the seeders using the the [ace](#app-manage
 3. [Controller](https://docs.adonisjs.com/guides/basics/controllers)
 4. [Mails](https://docs.adonisjs.com/guides/digging-deeper/mail)
 5. [Database](https://docs.adonisjs.com/guides/database/lucid) with [LucidJs](https://lucid.adonisjs.com/docs/introduction)
-6. [Authentication](https://docs.adonisjs.com/guides/authentication/introduction) with {Access Tokens](https://docs.adonisjs.com/guides/authentication/access-tokens-guard)
+6. [Authentication](https://docs.adonisjs.com/guides/authentication/introduction) with [Access Tokens](https://docs.adonisjs.com/guides/authentication/access-tokens-guard)
 7. [Middleware](https://docs.adonisjs.com/guides/basics/middleware)
 8. [Environment](https://docs.adonisjs.com/guides/getting-started/environment-variables)
 
