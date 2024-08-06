@@ -12,7 +12,8 @@ This app is not using the view rendering functionalities of Adonis. It is only g
 Ace is an adonis command manager that will help you create files and manage [database migations](#database-migration). You can also create custom commands. You can have more informations [here](https://docs.adonisjs.com/guides/references/commands).
 
 ### Routing
-You define routes and link them to the function of the controllers.
+You define routes and link them to the function of the controllers in 
+> start/routes.ts.
 ```JavaScript
 import router from '@adonisjs/core/services/router'
 
